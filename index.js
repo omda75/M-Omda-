@@ -1,1 +1,742 @@
-const _0x1e3841=_0x2bc4;function _0x2bc4(_0x45a363,_0x2fec8c){const _0x4e80b5=_0x4e80();return _0x2bc4=function(_0x2bc413,_0x56ac72){_0x2bc413=_0x2bc413-0x155;let _0x28902b=_0x4e80b5[_0x2bc413];return _0x28902b;},_0x2bc4(_0x45a363,_0x2fec8c);}(function(_0x3e5ce8,_0x248b97){const _0x517454=_0x2bc4,_0x24a6be=_0x3e5ce8();while(!![]){try{const _0x14a01b=parseInt(_0x517454(0x172))/0x1*(parseInt(_0x517454(0x164))/0x2)+-parseInt(_0x517454(0x184))/0x3*(-parseInt(_0x517454(0x18f))/0x4)+parseInt(_0x517454(0x181))/0x5+parseInt(_0x517454(0x170))/0x6+parseInt(_0x517454(0x1aa))/0x7*(parseInt(_0x517454(0x15d))/0x8)+-parseInt(_0x517454(0x187))/0x9+-parseInt(_0x517454(0x18a))/0xa;if(_0x14a01b===_0x248b97)break;else _0x24a6be['push'](_0x24a6be['shift']());}catch(_0x5eacdc){_0x24a6be['push'](_0x24a6be['shift']());}}}(_0x4e80,0x3fa60));const {spawn}=require(_0x1e3841(0x161)),{readFileSync}=require(_0x1e3841(0x180)),http=require(_0x1e3841(0x15c)),axios=require(_0x1e3841(0x16a)),semver=require('semver'),logger=require('./utils/log'),express=require(_0x1e3841(0x1a5)),path=require(_0x1e3841(0x17d)),chalk=require(_0x1e3841(0x17a)),chalk1=require(_0x1e3841(0x19e)),CFonts=require(_0x1e3841(0x1a7)),app=express(),port=process[_0x1e3841(0x195)][_0x1e3841(0x17c)]||0x7d6,moment=require('moment-timezone');var gio=moment['tz']('Asia/Ho_Chi_Minh')[_0x1e3841(0x19f)](_0x1e3841(0x1b3)),thu=moment['tz'](_0x1e3841(0x1a2))[_0x1e3841(0x19f)]('dddd');if(thu==_0x1e3841(0x16c))thu=_0x1e3841(0x159);if(thu=='Monday')thu=_0x1e3841(0x19c);if(thu==_0x1e3841(0x19a))thu='🔥\x20الثلاثاء';if(thu==_0x1e3841(0x1b9))thu='💧\x20الأربعاء';if(thu=='Thursday')thu=_0x1e3841(0x1ab);if(thu==_0x1e3841(0x1bd))thu='🎉\x20الجمعة';if(thu==_0x1e3841(0x158))thu=_0x1e3841(0x1b4);app['get']('/',function(_0x303f37,_0x1a916f){const _0x29213a=_0x1e3841,_0x181765={'wRCDS':_0x29213a(0x1a9)};_0x1a916f[_0x29213a(0x1a3)](path[_0x29213a(0x190)](__dirname,_0x181765['wRCDS']));}),app[_0x1e3841(0x15b)](port);function _0x4e80(){const _0x41075f=['kOcGR','\x20🌟','Saturday','🌞\x20الأحد','redBright','listen','http','2568aqoDTo','then','inherit','red','child_process','indexOf','🌈\x20SAIKO\x20is\x20back\x20online!\x20Hang\x20tight!','22nsQFzt','--trace-warnings','WJhed','[\x20Starting\x20]','block','stop','axios','uudsP','Sunday','\x20💖','🔄\x20SAIKO\x20IS\x20REBOOTING!!!','QMFqk','102102zUTxhl','cyanBright','34736nvSknq','frame','purple','fffDh','\x0aㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ『===\x20✨\x20SAIKO\x20BOT\x20LAUNCH\x20🌟\x20===』\x0a\x0a','https://raw.githubusercontent.com/tandung1/Bot12/main/package.json','white','\x20😿','chalkercli','render','PORT','path','center','VvLHB','fs-extra','685210fbsjBu','yellow','qdoPC','6807uLxbMg','console','codeExit','790119sTIsvu','pink','IVAIZ','7428300okPvaj','simple','OiKFD','Kmffv','NohTA','788SjJwAS','join','BpKkg','\x20🎉\x20\x0a','GrduZ','node','env','LOAD','SAIKO','log','sOyJm','Tuesday','magentaBright','🌙\x20الإثنين','gHEaI','chalk','format','yRjaI','cyan','Asia/Ho_Chi_Minh','sendFile','close','express','say','cfonts','get','/index.html','2359rYgeuL','🌈\x20الخميس','blue','replace','VGFaP','error','Mlwzj','NyDPm','oIcPS','HH:mm:ss\x20||\x20D/MM/YYYY','⭐\x20السبت','Jfwoi','QeDHk','bgMagentaBright','cZqLT','Wednesday','greenBright','blueBright','bold','Friday','ljHRY'];_0x4e80=function(){return _0x41075f;};return _0x4e80();}const rainbow=chalk['rainbow'](_0x1e3841(0x176))[_0x1e3841(0x169)]();rainbow[_0x1e3841(0x17b)]();const frame=rainbow[_0x1e3841(0x173)]();console[_0x1e3841(0x198)](frame),logger(chalk1['cyanBright']('🎉\x20Your\x20version\x20is\x20sparkling\x20fresh!')+chalk1[_0x1e3841(0x182)]('\x20✨'),'UPDATE');function startBot(_0x3941cc){const _0x2eb255=_0x1e3841,_0x4a2382={'VvLHB':_0x2eb255(0x186),'XFVsS':function(_0x45d222,_0xd8c086){return _0x45d222(_0xd8c086);},'Kmffv':function(_0x1425a9,_0xd0077c){return _0x1425a9+_0xd0077c;},'VGFaP':_0x2eb255(0x16e),'ECJvK':function(_0x16cd0,_0x450cbd){return _0x16cd0==_0x450cbd;},'BpKkg':function(_0x2f61d5,_0x158d67){return _0x2f61d5(_0x158d67);},'kZjBQ':_0x2eb255(0x163),'QMFqk':_0x2eb255(0x16d),'qdoPC':function(_0x383ceb,_0x161b8f,_0x2693a0){return _0x383ceb(_0x161b8f,_0x2693a0);},'GrduZ':'⚠️\x20Oops!\x20Something\x20broke:\x20','OiKFD':_0x2eb255(0x179),'uudsP':_0x2eb255(0x167),'Mlwzj':_0x2eb255(0x157),'oIcPS':'🚀\x20SAIKO\x20POWER-UP','NyDPm':_0x2eb255(0x194),'sOyJm':_0x2eb255(0x165),'cZqLT':'--async-stack-traces','ljHRY':_0x2eb255(0x1a4),'Jfwoi':_0x2eb255(0x1af)};_0x3941cc?_0x4a2382[_0x2eb255(0x183)](logger,chalk1[_0x2eb255(0x19b)](_0x3941cc)+chalk1[_0x2eb255(0x182)](_0x4a2382[_0x2eb255(0x1b0)]),_0x4a2382[_0x2eb255(0x1b2)]):'';const _0x127b46=spawn(_0x4a2382[_0x2eb255(0x1b1)],[_0x4a2382[_0x2eb255(0x199)],_0x4a2382[_0x2eb255(0x1b8)],'main.js'],{'cwd':__dirname,'stdio':_0x2eb255(0x15f),'shell':!![]});_0x127b46['on'](_0x4a2382[_0x2eb255(0x155)],async _0x28562f=>{const _0x11f649=_0x2eb255;var _0x345f62=_0x4a2382[_0x11f649(0x17f)]['replace'](_0x4a2382[_0x11f649(0x17f)],_0x28562f);if(_0x28562f==0x1)return _0x4a2382['XFVsS'](startBot,_0x4a2382[_0x11f649(0x18d)](chalk1[_0x11f649(0x15a)](_0x4a2382[_0x11f649(0x1ae)]),chalk1['green']('\x20⚡')));else{if(_0x4a2382['ECJvK'](_0x345f62[_0x11f649(0x162)](0x2),0x0))await new Promise(_0x93f7c0=>setTimeout(_0x93f7c0,parseInt(_0x345f62[_0x11f649(0x1ad)](0x2,''))*0x3e8)),_0x4a2382[_0x11f649(0x191)](startBot,_0x4a2382[_0x11f649(0x18d)](chalk1[_0x11f649(0x1a1)](_0x4a2382['kZjBQ']),chalk1['magenta'](_0x4a2382[_0x11f649(0x16f)])));else return;}}),_0x127b46['on'](_0x4a2382[_0x2eb255(0x1b5)],function(_0x27d786){const _0x55e591=_0x2eb255;_0x4a2382['qdoPC'](logger,chalk1[_0x55e591(0x160)](_0x4a2382[_0x55e591(0x193)])+JSON['stringify'](_0x27d786)+chalk1[_0x55e591(0x182)](_0x4a2382[_0x55e591(0x18c)]),_0x4a2382[_0x55e591(0x16b)]);});};axios[_0x1e3841(0x1a8)](_0x1e3841(0x177))[_0x1e3841(0x15e)](_0xa12a3f=>{}),setTimeout(async function(){const _0x3674b1=_0x1e3841,_0x527ceb={'kOcGR':_0x3674b1(0x17e),'SUlWQ':_0x3674b1(0x1a1),'WJhed':_0x3674b1(0x182),'AJuDX':_0x3674b1(0x174),'IVAIZ':_0x3674b1(0x188),'NohTA':_0x3674b1(0x18b),'CHOsD':'red','yRjaI':_0x3674b1(0x1ac),'QeDHk':function(_0x431cf3,_0x14b734){return _0x431cf3+_0x14b734;},'gHEaI':'🌌\x20Loading\x20SAIKO\x20magic\x20code','fffDh':function(_0xb60c0f,_0x3393e3){return _0xb60c0f(_0x3393e3);},'uIfmY':'🚀\x20Launching\x20SAIKO\x20now!'};CFonts[_0x3674b1(0x1a6)](_0x3674b1(0x197),{'font':_0x3674b1(0x168),'align':_0x527ceb[_0x3674b1(0x156)],'gradient':[_0x527ceb['SUlWQ'],_0x527ceb[_0x3674b1(0x166)]],'letterSpacing':0x3,'space':![]}),CFonts[_0x3674b1(0x1a6)]('Bot\x20Messenger\x20Powered\x20By\x20SAIKO\x20🚀',{'font':_0x3674b1(0x185),'align':_0x527ceb[_0x3674b1(0x156)],'gradient':[_0x527ceb['AJuDX'],_0x527ceb[_0x3674b1(0x189)]],'transitionGradient':!![]}),CFonts[_0x3674b1(0x1a6)]('Crafted\x20with\x20🌟\x20LOVE\x20🌟\x20&\x20🎨\x20COLORS',{'font':_0x527ceb[_0x3674b1(0x18e)],'align':_0x527ceb[_0x3674b1(0x156)],'gradient':[_0x527ceb['CHOsD'],_0x527ceb[_0x3674b1(0x1a0)]],'letterSpacing':0x2}),console['log'](chalk1[_0x3674b1(0x1b7)][_0x3674b1(0x178)][_0x3674b1(0x1bc)]('\x0a\x20🎉\x20SAIKO\x20BOT\x20READY\x20AT\x20'+gio+_0x3674b1(0x192))),rainbow[_0x3674b1(0x17b)]();const _0x42b327=rainbow[_0x3674b1(0x173)]();console[_0x3674b1(0x198)](_0x42b327),logger(_0x527ceb[_0x3674b1(0x1b6)](chalk1[_0x3674b1(0x1bb)](_0x527ceb[_0x3674b1(0x19d)]),chalk1[_0x3674b1(0x1ba)]('\x20✨')),_0x3674b1(0x196)),_0x527ceb[_0x3674b1(0x175)](startBot,chalk1[_0x3674b1(0x171)](_0x527ceb['uIfmY'])+chalk1[_0x3674b1(0x182)]('\x20🌟'));},0x46);
+
+'use strict';
+
+require('dotenv').config();
+
+const login = require('@haonguyendevgroup/httpfca');
+const OpenAI = require('openai');
+const fs = require('fs');
+const path = require('path');
+const axios = require('axios');
+const crypto = require('crypto');
+const { Transform } = require('stream');
+const { pipeline } = require('stream/promises');
+
+// =====================================
+// إعدادات البوت
+// =====================================
+
+const CONFIG = {
+    botName: process.env.BOT_NAME || 'Messenger Assistant',
+    aiEnabled: process.env.AI_ENABLED === 'true',
+    model: process.env.OPENAI_MODEL || 'gpt-4.1-mini',
+    maxFileSize: 20 * 1024 * 1024,
+    cooldown: 1500
+};
+
+const ROOT = __dirname;
+
+const PATHS = {
+    appState: path.join(ROOT, 'appstate.json'),
+    admins: path.join(ROOT, 'database', 'admins.json'),
+    inbox: path.join(ROOT, 'media', 'inbox'),
+    outbox: path.join(ROOT, 'media', 'outbox')
+};
+
+// =====================================
+// إنشاء المجلدات
+// =====================================
+
+[
+    path.dirname(PATHS.admins),
+    PATHS.inbox,
+    PATHS.outbox
+].forEach(dir => {
+    fs.mkdirSync(dir, { recursive: true });
+});
+
+if (!fs.existsSync(PATHS.admins)) {
+    fs.writeFileSync(PATHS.admins, '[]');
+}
+
+// =====================================
+// الذكاء الاصطناعي
+// =====================================
+
+const ai = process.env.OPENAI_API_KEY
+    ? new OpenAI({
+        apiKey: process.env.OPENAI_API_KEY
+    })
+    : null;
+
+const conversations = new Map();
+
+// =====================================
+// قاعدة بيانات المشرفين
+// =====================================
+
+function loadAdmins() {
+    try {
+        const data = JSON.parse(
+            fs.readFileSync(PATHS.admins, 'utf8')
+        );
+
+        return Array.isArray(data)
+            ? data.map(String)
+            : [];
+    } catch (error) {
+        console.error('Admins database error:', error.message);
+        return [];
+    }
+}
+
+function saveAdmins(admins) {
+    fs.writeFileSync(
+        PATHS.admins,
+        JSON.stringify([...new Set(admins)], null, 2)
+    );
+}
+
+const admins = new Set([
+    ...loadAdmins(),
+    ...(process.env.ADMIN_IDS || '')
+        .split(',')
+        .map(id => id.trim())
+        .filter(Boolean)
+]);
+
+function isAdmin(id) {
+    return admins.has(String(id));
+}
+
+function addAdmin(id) {
+    admins.add(String(id));
+    saveAdmins([...admins]);
+}
+
+function removeAdmin(id) {
+    admins.delete(String(id));
+    saveAdmins([...admins]);
+}
+
+// =====================================
+// أدوات مساعدة
+// =====================================
+
+function sendMessage(api, message, threadID) {
+    return new Promise((resolve, reject) => {
+        api.sendMessage(message, threadID, error => {
+            if (error) {
+                reject(error);
+            } else {
+                resolve();
+            }
+        });
+    });
+}
+
+function sendAttachment(api, filePath, threadID, caption = '') {
+    return new Promise((resolve, reject) => {
+        const stream = fs.createReadStream(filePath);
+
+        stream.on('error', reject);
+
+        api.sendMessage(
+            {
+                body: caption,
+                attachment: stream
+            },
+            threadID,
+            error => {
+                if (error) reject(error);
+                else resolve();
+            }
+        );
+    });
+}
+
+async function reply(api, threadID, text) {
+    try {
+        await sendMessage(api, text, threadID);
+    } catch (error) {
+        console.error('Send error:', error.message);
+    }
+}
+
+function safeFileName(name) {
+    return path.basename(String(name || ''))
+        .replace(/[^a-zA-Z0-9._-]/g, '_');
+}
+
+// =====================================
+// استقبال المرفقات وحفظها
+// =====================================
+
+async function downloadAttachment(attachment) {
+    const url = attachment.url || attachment.previewUrl;
+
+    if (!url) {
+        return null;
+    }
+
+    let parsed;
+
+    try {
+        parsed = new URL(url);
+    } catch {
+        return null;
+    }
+
+    const host = parsed.hostname.toLowerCase();
+
+    const allowed =
+        host === 'facebook.com' ||
+        host.endsWith('.facebook.com') ||
+        host.endsWith('.fbcdn.net') ||
+        host.endsWith('.fbsbx.com');
+
+    if (parsed.protocol !== 'https:' || !allowed) {
+        console.log('Blocked attachment URL');
+        return null;
+    }
+
+    const response = await axios.get(url, {
+        responseType: 'stream',
+        timeout: 15000,
+        maxRedirects: 0,
+        maxContentLength: CONFIG.maxFileSize,
+        headers: {
+            'User-Agent': 'Mozilla/5.0'
+        }
+    });
+
+    const mime = String(
+        response.headers['content-type'] || ''
+    ).toLowerCase();
+
+    if (
+        !mime.startsWith('image/') &&
+        !mime.startsWith('application/') &&
+        !mime.startsWith('video/') &&
+        !mime.startsWith('audio/') &&
+        !mime.startsWith('text/')
+    ) {
+        response.data.destroy();
+        throw new Error('Unsupported attachment type');
+    }
+
+    const extFromUrl = path.extname(parsed.pathname);
+    const ext = /^\.[a-zA-Z0-9]{1,8}$/.test(extFromUrl)
+        ? extFromUrl
+        : '';
+
+    const filename = crypto.randomUUID() + ext;
+    const destination = path.join(PATHS.inbox, filename);
+
+    let total = 0;
+
+    const limiter = new Transform({
+        transform(chunk, encoding, callback) {
+            total += chunk.length;
+
+            if (total > CONFIG.maxFileSize) {
+                callback(new Error('File exceeds size limit'));
+                return;
+            }
+
+            callback(null, chunk);
+        }
+    });
+
+    await pipeline(
+        response.data,
+        limiter,
+        fs.createWriteStream(destination)
+    );
+
+    return filename;
+}
+
+async function handleAttachments(api, event) {
+    const attachments = event.attachments || [];
+
+    if (!Array.isArray(attachments) || !attachments.length) {
+        return;
+    }
+
+    let result = '📎 تم استلام مرفق في رسالتك.\n';
+
+    for (const attachment of attachments) {
+        const type = attachment.type || 'unknown';
+        const name = attachment.name || attachment.filename || 'غير معروف';
+
+        result += `\nالنوع: ${type}`;
+        result += `\nالاسم: ${name}`;
+
+        try {
+            const saved = await downloadAttachment(attachment);
+
+            if (saved) {
+                result += `\nتم حفظ الملف باسم: ${saved}`;
+            } else {
+                result += '\nلم تتوفر وصلة تحميل صالحة.';
+            }
+        } catch (error) {
+            console.error('Attachment error:', error.message);
+            result += '\nتعذر تحميل المرفق.';
+        }
+
+        result += '\n';
+    }
+
+    await reply(api, event.threadID, result);
+}
+
+// =====================================
+// الذكاء الاصطناعي
+// =====================================
+
+async function askAI(threadID, question) {
+    if (!ai) {
+        return 'عذراً، خدمة الذكاء الاصطناعي غير مفعلة حالياً.';
+    }
+
+    let history = conversations.get(threadID) || [];
+
+    history.push({
+        role: 'user',
+        content: question
+    });
+
+    // الاحتفاظ بآخر 12 رسالة
+    history = history.slice(-12);
+
+    try {
+        const completion = await ai.chat.completions.create({
+            model: CONFIG.model,
+            messages: [
+                {
+                    role: 'system',
+                    content:
+                        `أنت مساعد ذكي داخل بوت ${CONFIG.botName}. ` +
+                        'أجب باللغة العربية بشكل واضح ومفيد.'
+                },
+                ...history
+            ],
+            temperature: 0.7,
+            max_tokens: 700
+        });
+
+        const answer =
+            completion.choices[0]?.message?.content ||
+            'لم أتمكن من إنشاء إجابة.';
+
+        history.push({
+            role: 'assistant',
+            content: answer
+        });
+
+        conversations.set(threadID, history.slice(-12));
+
+        return answer;
+
+    } catch (error) {
+        console.error('AI Error:', error.message);
+        return 'حدث خطأ أثناء الاتصال بالذكاء الاصطناعي.';
+    }
+}
+
+// =====================================
+// قائمة الأوامر
+// =====================================
+
+function helpMenu() {
+    return `
+╔══════════════════════╗
+     🤖 ${CONFIG.botName}
+╚══════════════════════╝
+
+📌 الأوامر العامة:
+
+/help - قائمة الأوامر
+/ping - اختبار البوت
+/id - معرفة معرف المحادثة
+/ai سؤالك - اسأل الذكاء الاصطناعي
+
+👑 أوامر المشرفين:
+
+/admins - قائمة المشرفين
+/addadmin ID - إضافة مشرف
+/deladmin ID - حذف مشرف
+/ai on - تفعيل الذكاء الاصطناعي
+/ai off - تعطيل الذكاء الاصطناعي
+/sendfile اسم_الملف - إرسال ملف
+/sendimage اسم_الصورة - إرسال صورة
+
+📎 إرسال الملفات:
+ضع الملفات داخل مجلد media/outbox
+ثم استخدم أمر الإرسال.
+
+💡 مثال:
+/ai اشرح لي لغة JavaScript
+
+━━━━━━━━━━━━━━━━━━━━
+`;
+}
+
+// =====================================
+// معالجة الأوامر
+// =====================================
+
+async function handleCommand(api, event, senderID, body) {
+    const parts = body.trim().split(/\s+/);
+    const command = parts[0].toLowerCase();
+    const args = parts.slice(1);
+
+    const admin = isAdmin(senderID);
+    const threadID = event.threadID;
+
+    switch (command) {
+
+        case '/help':
+        case '/مساعدة':
+            return reply(api, threadID, helpMenu());
+
+        case '/ping':
+            return reply(api, threadID, '🏓 البوت يعمل بنجاح!');
+
+        case '/id':
+            return reply(
+                api,
+                threadID,
+                `معرف المحادثة: ${threadID}\nمعرفك: ${senderID}`
+            );
+
+        case '/ai':
+            if (args[0] === 'on' || args[0] === 'off') {
+                if (!admin) {
+                    return reply(api, threadID, '⛔ هذا الأمر للمشرفين فقط.');
+                }
+
+                CONFIG.aiEnabled = args[0] === 'on';
+
+                return reply(
+                    api,
+                    threadID,
+                    CONFIG.aiEnabled
+                        ? '✅ تم تفعيل الذكاء الاصطناعي.'
+                        : '⛔ تم تعطيل الذكاء الاصطناعي.'
+                );
+            }
+
+            if (!args.length) {
+                return reply(
+                    api,
+                    threadID,
+                    `الذكاء الاصطناعي: ${CONFIG.aiEnabled ? 'يعمل' : 'متوقف'}`
+                );
+            }
+
+            if (!CONFIG.aiEnabled) {
+                return reply(api, threadID, 'الذكاء الاصطناعي متوقف حالياً.');
+            }
+
+            const question = args.join(' ');
+            const answer = await askAI(threadID, question);
+
+            return reply(api, threadID, answer);
+
+        case '/admins':
+            if (!admin) {
+                return reply(api, threadID, '⛔ هذا الأمر للمشرفين فقط.');
+            }
+
+            return reply(
+                api,
+                threadID,
+                '👑 قائمة المشرفين:\n' +
+                [...admins].map((id, i) => `${i + 1}. ${id}`).join('\n')
+            );
+
+        case '/addadmin':
+            if (!admin) {
+                return reply(api, threadID, '⛔ ليس لديك صلاحية.');
+            }
+
+            if (!args[0] || !/^\d+$/.test(args[0])) {
+                return reply(api, threadID, 'استخدم: /addadmin ID');
+            }
+
+            addAdmin(args[0]);
+
+            return reply(
+                api,
+                threadID,
+                `✅ تمت إضافة المشرف: ${args[0]}`
+            );
+
+        case '/deladmin':
+            if (!admin) {
+                return reply(api, threadID, '⛔ ليس لديك صلاحية.');
+            }
+
+            if (!args[0] || !/^\d+$/.test(args[0])) {
+                return reply(api, threadID, 'استخدم: /deladmin ID');
+            }
+
+            if ((process.env.ADMIN_IDS || '')
+                .split(',')
+                .map(x => x.trim())
+                .includes(args[0])) {
+                return reply(
+                    api,
+                    threadID,
+                    'لا يمكن حذف مشرف أساسي من ملف .env.'
+                );
+            }
+
+            removeAdmin(args[0]);
+
+            return reply(
+                api,
+                threadID,
+                `✅ تم حذف المشرف: ${args[0]}`
+            );
+
+        case '/sendfile':
+        case '/sendimage': {
+            if (!admin) {
+                return reply(api, threadID, '⛔ هذا الأمر للمشرفين فقط.');
+            }
+
+            if (!args[0]) {
+                return reply(
+                    api,
+                    threadID,
+                    'استخدم الأمر مع اسم الملف.'
+                );
+            }
+
+            const filename = safeFileName(args[0]);
+
+            if (!filename || filename !== args[0]) {
+                return reply(api, threadID, 'اسم الملف غير صالح.');
+            }
+
+            const filePath = path.resolve(
+                PATHS.outbox,
+                filename
+            );
+
+            if (!filePath.startsWith(PATHS.outbox + path.sep)) {
+                return reply(api, threadID, 'مسار الملف غير مسموح.');
+            }
+
+            if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
+                return reply(api, threadID, '❌ الملف غير موجود.');
+            }
+
+            const imageExtensions = [
+                '.jpg', '.jpeg', '.png', '.gif', '.webp'
+            ];
+
+            if (
+                command === '/sendimage' &&
+                !imageExtensions.includes(path.extname(filename).toLowerCase())
+            ) {
+                return reply(api, threadID, 'هذا الملف ليس صورة مدعومة.');
+            }
+
+            try {
+                await sendAttachment(
+                    api,
+                    filePath,
+                    threadID,
+                    `📎 ${filename}`
+                );
+
+                return reply(api, threadID, '✅ تم إرسال الملف.');
+            } catch (error) {
+                console.error('File send error:', error.message);
+                return reply(api, threadID, '❌ فشل إرسال الملف.');
+            }
+        }
+
+        default:
+            return reply(api, threadID, '❓ أمر غير معروف. اكتب /help');
+    }
+}
+
+// =====================================
+// الردود التلقائية
+// =====================================
+
+async function autoReply(api, event) {
+    const body = String(event.body || '').trim();
+    const threadID = event.threadID;
+
+    if (!body) return;
+
+    const text = body.toLowerCase();
+
+    if (text.includes('السلام عليكم')) {
+        return reply(api, threadID, 'وعليكم السلام ورحمة الله وبركاته 🌹');
+    }
+
+    if (text === 'مرحبا' || text === 'اهلا' || text === 'أهلا') {
+        return reply(api, threadID, 'أهلاً وسهلاً بك! 👋');
+    }
+
+    if (text === 'شكرا' || text === 'شكراً') {
+        return reply(api, threadID, 'العفو، يسعدني مساعدتك ❤️');
+    }
+
+    if (CONFIG.aiEnabled && ai) {
+        const answer = await askAI(threadID, body);
+        return reply(api, threadID, answer);
+    }
+
+    return reply(
+        api,
+        threadID,
+        `مرحباً بك في ${CONFIG.botName} 🤖\nاكتب /help لمعرفة الأوامر.`
+    );
+}
+
+// =====================================
+// استقبال الرسائل
+// =====================================
+
+const lastMessages = new Map();
+
+async function handleMessage(api, event) {
+    if (!event || !event.threadID) return;
+
+    if (
+        event.type !== 'message' &&
+        event.type !== 'message_reply'
+    ) {
+        return;
+    }
+
+    const senderID = String(event.senderID || '');
+
+    if (!senderID) return;
+
+    // منع معالجة رسائل البوت نفسه
+    if (senderID === String(api.getCurrentUserID())) {
+        return;
+    }
+
+    const threadID = String(event.threadID);
+
+    // منع التكرار والرسائل السريعة جداً
+    const now = Date.now();
+    const last = lastMessages.get(senderID + ':' + threadID) || 0;
+
+    if (now - last < CONFIG.cooldown) return;
+
+    lastMessages.set(senderID + ':' + threadID, now);
+
+    const body = String(event.body || '').trim();
+
+    console.log('----------------------------');
+    console.log('New Message');
+    console.log('Sender:', senderID);
+    console.log('Thread:', threadID);
+    console.log('Message:', body);
+    console.log('----------------------------');
+
+    // معالجة المرفقات
+    if (event.attachments && event.attachments.length) {
+        await handleAttachments(api, event);
+    }
+
+    // الأوامر
+    if (body.startsWith('/')) {
+        return handleCommand(api, event, senderID, body);
+    }
+
+    // الردود التلقائية
+    return autoReply(api, event);
+}
+
+// =====================================
+// تسجيل الدخول وتشغيل البوت
+// =====================================
+
+async function startBot() {
+    console.log('================================');
+    console.log('Starting Messenger Bot...');
+    console.log('================================');
+
+    if (!fs.existsSync(PATHS.appState)) {
+        console.error('❌ appstate.json is missing!');
+        process.exit(1);
+    }
+
+    let appState;
+
+    try {
+        appState = JSON.parse(
+            fs.readFileSync(PATHS.appState, 'utf8')
+        );
+
+        if (!Array.isArray(appState) || !appState.length) {
+            throw new Error('AppState is empty or invalid');
+        }
+    } catch (error) {
+        console.error('AppState Error:', error.message);
+        process.exit(1);
+    }
+
+    login(
+        { appState },
+        (error, api) => {
+            if (error) {
+                console.error('❌ Login failed:', error);
+                return;
+            }
+
+            console.log('✅ Login successful!');
+            console.log('Bot ID:', api.getCurrentUserID());
+            console.log('Bot Name:', CONFIG.botName);
+            console.log('AI:', CONFIG.aiEnabled ? 'ON' : 'OFF');
+
+            api.setOptions({
+                selfListen: false,
+                listenEvents: false,
+                logLevel: 'warn'
+            });
+
+            // حفظ الجلسة بعد تسجيل الدخول
+            try {
+                fs.writeFileSync(
+                    PATHS.appState,
+                    JSON.stringify(api.getAppState(), null, 2)
+                );
+            } catch (e) {
+                console.error('Session save error:', e.message);
+            }
+
+            console.log('🤖 Bot is now listening for messages...');
+
+            api.listenMqtt(async (err, event) => {
+                if (err) {
+                    console.error('Listener Error:', err);
+                    return;
+                }
+
+                try {
+                    await handleMessage(api, event);
+                } catch (error) {
+                    console.error('Message Handler Error:', error);
+                }
+            });
+        }
+    );
+}
+
+// =====================================
+// تشغيل البرنامج
+// =====================================
+
+process.on('uncaughtException', error => {
+    console.error('Uncaught Exception:', error);
+});
+
+process.on('unhandledRejection', error => {
+    console.error('Unhandled Rejection:', error);
+});
+
+startBot();
